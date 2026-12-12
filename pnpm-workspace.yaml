@@ -1,0 +1,5 @@
+minimumReleaseAgeExclude:
+  - electron@45.7.0
+onlyBuiltDependencies:
+  - electron
+  - esbuild

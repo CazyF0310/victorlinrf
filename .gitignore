@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.pnpm-store/
+.pnpm-cache/
+
+# build output
+dist/
+release/
+out/
+*.zip
+*.7z
+
+# local runtime data
+public/imports/
+*.log
+*.local
+
+# environment / machine-specific config
+.env
+.env.*
+!.env.example
+.npmrc
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# temporary
+.tmp/
+.vite/
+.edgeprof/
+.chromeprof*/
