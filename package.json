@@ -7,6 +7,10 @@
   "main": "electron/main.cjs",
   "author": "Cgo",
   "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CazyF0310/victorlinrf.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",

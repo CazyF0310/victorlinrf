@@ -5,7 +5,7 @@
 项目支持多文件与整文件夹导入、文件夹拖拽整理、组合筛选、大图预览、本地持久化和深浅主题，最终打包为无需安装的绿色版软件。
 
 > 当前版本不预置任何素材或文件夹，首次启动为空库。  
-> Windows 构建产物可在仓库的 Releases 中获取。
+> Windows 构建产物可在 [GitHub Releases](https://github.com/CazyF0310/victorlinrf/releases/tag/v0.1.0) 中获取。
 
 ![Cgo 深色界面](docs/screenshots/main-dark.png)
 
